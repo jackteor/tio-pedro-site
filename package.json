@@ -1,0 +1,11 @@
+{
+  "name": "tio-pedro",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "11.1.12"
+  },
+  "scripts": {
+    "test": "node build-site.mjs && node --test tests/*.test.mjs"
+  }
+}
