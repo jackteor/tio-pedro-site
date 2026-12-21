@@ -8,3 +8,11 @@
 .area-label,.material-field legend,.treatment-field legend,.material-option,.treatment-options label,.estimate-label,.calc-submit,.calculator .button{font-size:14px}.treatment-hint{font-size:11px}.calc-subtitle{font-size:14px}.calc-footnote,.range-labels,.estimate small{font-size:12px}.calc-eyebrow{font-size:11px}.section-intro,.service-body p,.philosophy-copy>p:not(.eyebrow),.process-grid p,.faq-list details p,.contact-section p:not(.eyebrow){font-size:16px}.service-link,.desktop-nav,.nav-contact,.text-link,.philosophy-copy .button,.contact-section .button,.faq-heading .text-link,.request-summary>span,#lead-form label{font-size:14px}.approach-item p,.approach-item h3,.request-intro{font-size:15px}.faq-list summary{font-size:16px}.locations .shell{font-size:14px}.request-summary small{font-size:12px}#lead-form .consent,.form-disclaimer{font-size:12px}.service-body p{min-height:110px}.service-grid .service-image>span,.eyebrow{font-size:12px}.hero-copy .eyebrow{font-size:11px}.footer-links{font-size:12px}.hero-actions .button{font-size:14px}.calc-subtitle{margin-bottom:16px}.treatment-options label{padding:9px 10px}.calc-footnote{max-width:330px}.hero-grid{align-items:center}.hero h1{font-size:clamp(64px,6.6vw,92px)}
 @media(max-width:980px) and (min-width:761px){.hero-grid{grid-template-columns:1fr 370px;gap:26px}.hero h1{font-size:60px}.treatment-hint{display:none}.hero-actions .button{font-size:12px}.hero-actions{gap:20px}.service-body p{min-height:142px}.locations .shell{font-size:12px;gap:11px}}
 @media(max-width:760px){.hero h1{font-size:clamp(55px,12vw,80px)}.hero-actions .button{font-size:12px}.service-body p{min-height:0}.treatment-options label{font-size:13px}.treatment-hint{font-size:10px}.calc-subtitle{font-size:14px}.contact-buttons .button{font-size:12px}.locations .shell{font-size:12px;gap:8px 18px}.form-row{grid-template-columns:1fr}.form-row label+label{margin-top:5px}.request-dialog h2{font-size:32px}.service-grid .service-image>span{font-size:11px}.footer-links{font-size:11px;gap:20px}}
+
+@media(max-width:359px){
+  .header .brand{gap:7px}
+  .header .brand-symbol{width:44px;height:44px}
+  .header .brand-type{font-size:23px}
+  .header .brand-type small{font-size:7px;letter-spacing:.11em}
+  .header .nav-end{gap:8px}
+}
