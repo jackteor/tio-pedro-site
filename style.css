@@ -16,3 +16,9 @@
   .header .brand-type small{font-size:7px;letter-spacing:.11em}
   .header .nav-end{gap:8px}
 }
+
+.tp-play{color:#e5c595;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.tp-play span:first-child{font:22px Georgia}
+.desktop-nav .tp-play{border:1px solid #e5c59566;padding:6px 12px;border-radius:4px}
+.desktop-nav{align-items:center}
+@media(min-width:981px) and (max-width:1220px){.desktop-nav{gap:14px;font-size:12px}.desktop-nav .tp-play{padding:5px 7px}.nav-end{gap:11px}.nav{gap:8px}.nav-contact{font-size:12px}.header .shell{width:96%}}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ajedrez de mármol · Tío Pedro</title><link rel="icon" href="mark.svg"><link rel="stylesheet" href="salon.css"><script type="module" src="salon.mjs"></script></head>
+<body data-netlify>
+<header><a class="brand" href="/"><img src="mark.svg" alt="" width="50" height="50"><span>tío pedro<small>MARBLE & STONE CARE</small></span></a><div class="langs"><button>ES</button><button>EN</button><button>RU</button></div><a class="back" href="/">← <span data-t="back"></span></a></header>
+<main>
+<section class="table">
+<div class="player" id="top"></div>
+<div class="frame"><div id="board"></div></div>
+<div class="player" id="bottom"></div>
+</section>
+<aside>
+<div class="eyebrow">TÍO PEDRO <i></i> MARBELLA</div>
+<h1></h1>
+<div class="status" role="status"><b></b><span id="turn"></span></div>
+<div class="tools"><button id="undo"><svg viewBox="0 0 24 24"><path d="M9 4 3 10l6 6M4 10h10q7 0 7 9"/></svg><span data-t="undo"></span></button><button id="flip"><svg viewBox="0 0 24 24"><path d="M2 9a10 10 0 0 1 17-4l2 3m0-6v6h-6M22 15a10 10 0 0 1-17 4l-2-3m0 6v-6h6"/></svg><span data-t="flip"></span></button><button id="history"><svg viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.3M3 12h.3M3 19h.3"/></svg><span data-t="moves"></span></button></div>
+<div class="row"><label for="mode" data-t="mode"></label><select id="mode"></select></div>
+<div class="row" id="difficulty"><label for="level" data-t="level"></label><select id="level"></select></div>
+<div class="stone"><div class="caption" data-t="finish"></div><div class="swatches"><button id="gloss"><i></i><span data-t="gloss"></span></button><button id="matte"><i></i><span data-t="matte"></span></button></div></div>
+<button class="main" id="restart"><span data-t="new"></span><span>↗</span></button>
+<a class="quote" href="/#calculadora" data-t="quote"></a>
+</aside>
+</main>
+<dialog><button id="close" aria-label="Close">×</button><h2></h2><div id="content"></div></dialog>
+</body></html>
